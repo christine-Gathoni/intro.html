@@ -1,0 +1,14 @@
+<html>
+    <head>
+    <title>introduction</title>
+    </head>
+    <body>
+        </h1>learn javascript</h1>
+        <script>
+        let name="joy";
+        console.log(name);
+        let num="2026"
+        console.log(num);
+        </script>
+    </body>
+</html>
